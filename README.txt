@@ -57,7 +57,6 @@
 ──────────────────────────────────────────────────
 
   Generated with MACTOOL
-  A tool developed by Mountain Air Construction
-  for its employees.
+  A tool developed by JorgeSanchez.js.
 
 ══════════════════════════════════════════════════
